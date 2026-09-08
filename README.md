@@ -1,5 +1,4 @@
-##Work In Progress
-**Aynak – Premium Secure Courier Platform** (A B2B service for high-priority, secure urban logistics)
+
 
 - **Services:**
     1. **Client Service** → Manages business client accounts, contracts, authentication, and API keys.
